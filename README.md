@@ -1,29 +1,15 @@
-# Akshat Agarwal — GitHub Pages Portfolio
+# Akshat Agarwal — Interactive Portfolio
 
-A responsive, dark neon-style portfolio website for **Akshat Agarwal | Lead AI Data Analyst**.
+This package contains the responsive portfolio website, professional portrait, and CV.
 
-## Publish it on GitHub Pages
+## Publish with GitHub Pages
+1. Open the repository `AkshatAgarwalDA.github.io`.
+2. Upload/replace `index.html` in the repository root.
+3. Upload the complete `assets` folder alongside it (keep the filenames unchanged).
+4. Commit the changes to the `main` branch.
+5. In Settings → Pages, ensure deployment is from `main` and `/ (root)`.
+6. After deployment, visit https://akshatagarwalda.github.io/.
 
-1. Sign in to GitHub and open your account: https://github.com/AkshatAgarwalDA
-2. Create a new **public** repository named exactly `AkshatAgarwalDA.github.io`.
-3. Upload `index.html`, `README.md`, `akshat-professional.jpg`, and your CV PDF to the repository root.
-4. If you add your CV PDF, name it exactly `Akshat_Agarwal_CV.pdf` so the résumé button works.
-5. Open **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**.
-7. Select branch `main` and folder `/ (root)`, then Save.
-8. Wait a few minutes. Your site should appear at:
-   https://AkshatAgarwalDA.github.io
+The hero uses `assets/akshat-professional.jpg` and the CV button downloads `assets/Akshat_Agarwal_CV.pdf`. Keep both assets in place.
 
-## Personalization before publishing
-
-- The hero currently uses an `AA` initials avatar because no profile photo was supplied. Replace the `.avatar` element with an image if you want your photo.
-- Project summaries and achievements are based on the CV details provided.
-- Review every project description and metric to ensure it is accurate and appropriate for public display.
-- Do not upload confidential client data, internal dashboards, credentials, or proprietary code.
-- The CV download button expects a file named `Akshat_Agarwal_CV.pdf` in the repository root.
-
-## Files
-
-- `index.html` — responsive portfolio with scroll reveals, animated gradient, floating portrait, rotating role headline, count-up stats and scroll progress.
-- `akshat-professional.jpg` — generated professional portrait used in the hero.
-- `README.md` — setup and publishing instructions.
+The pink dotted orbital rings and subtle background particles are CSS animations. The site also respects the visitor's reduced-motion accessibility preference.
