@@ -18,12 +18,15 @@ A responsive, single-page portfolio for **Akshat Agarwal**, focused on Lead AI D
 .
 ├── index.html
 ├── README.md
+├── favicon.svg
+├── robots.txt
+├── sitemap.xml
 └── assets/
     ├── akshat-professional.jpg
     └── Akshat_Agarwal_CV.pdf
 ```
 
-Keep the asset filenames and folder paths unchanged. The page references the portrait and CV from the `assets/` directory.
+Keep the asset filenames and folder paths unchanged. The live page references the portrait and CV from the `assets/` directory. Root-level copies of the CV and portrait, along with the ZIP archives, are legacy downloads; they are not used by the live page.
 
 ## Publish and maintain
 
