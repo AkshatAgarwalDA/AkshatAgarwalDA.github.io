@@ -1,6 +1,6 @@
 # Akshat Agarwal — Professional Portfolio
 
-A responsive, single-page portfolio for **Akshat Agarwal**, focused on Lead AI Data Analysis, business intelligence, financial analytics and AI-assisted operations.
+A responsive, single-page portfolio for **Akshat Agarwal**, focused on Lead AI Data Analytics, business intelligence, financial analytics and AI-assisted operations.
 
 **Live website:** https://akshatagarwalda.github.io/
 
