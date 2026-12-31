@@ -1,15 +1,51 @@
-# Akshat Agarwal — Interactive Portfolio
+# Akshat Agarwal — Professional Portfolio
 
-This package contains the responsive portfolio website, professional portrait, and CV.
+A responsive, single-page portfolio for **Akshat Agarwal**, focused on Lead AI Data Analysis, business intelligence, financial analytics and AI-assisted operations.
 
-## Publish with GitHub Pages
-1. Open the repository `AkshatAgarwalDA.github.io`.
-2. Upload/replace `index.html` in the repository root.
-3. Upload the complete `assets` folder alongside it (keep the filenames unchanged).
-4. Commit the changes to the `main` branch.
-5. In Settings → Pages, ensure deployment is from `main` and `/ (root)`.
-6. After deployment, visit https://akshatagarwalda.github.io/.
+**Live website:** https://akshatagarwalda.github.io/
 
-The hero uses `assets/akshat-professional.jpg` and the CV button downloads `assets/Akshat_Agarwal_CV.pdf`. Keep both assets in place.
+## What's included
 
-The pink dotted orbital rings and subtle background particles are CSS animations. The site also respects the visitor's reduced-motion accessibility preference.
+- Responsive portfolio with Home, About, Skills, Projects, Experience, Education, Certifications and Contact sections.
+- Professional portrait and downloadable CV.
+- Project overview dialogs and links to detailed GitHub case studies.
+- Mobile navigation, section-aware navigation state and back-to-top control.
+- Lightweight visual effects with reduced-motion support and mobile performance safeguards.
+
+## Repository structure
+
+```text
+.
+├── index.html
+├── README.md
+└── assets/
+    ├── akshat-professional.jpg
+    └── Akshat_Agarwal_CV.pdf
+```
+
+Keep the asset filenames and folder paths unchanged. The page references the portrait and CV from the `assets/` directory.
+
+## Publish and maintain
+
+This repository is deployed with GitHub Pages from the `main` branch and repository root.
+
+1. Make changes to `index.html` or the existing files in `assets/`.
+2. Keep all image and document references relative to the repository root.
+3. Commit changes to `main`.
+4. Confirm the GitHub Pages deployment completes, then check the live website on desktop and mobile.
+
+## Accessibility and performance
+
+- Semantic HTML and descriptive image alternative text.
+- Keyboard-accessible navigation, project dialogs and controls.
+- Respects `prefers-reduced-motion`.
+- Reduces animated background effects on smaller screens to limit repaint work.
+- Uses no frontend framework or build step; the site is served as static HTML, CSS and JavaScript.
+
+## Related work
+
+- [GitHub profile and analytics project repository](https://github.com/AkshatAgarwalDA)
+- [LinkedIn](https://linkedin.com/in/akshat-agarwal-59aba9227)
+- [Email](mailto:akshatagarwal60.aa@gmail.com)
+
+© Akshat Agarwal. Portfolio content and professional details are maintained by the repository owner.
